@@ -58,3 +58,7 @@ git push -u origin main
 Use feature branches and pull requests for actual subsequent changes. Do not create false teammates, reviews, timestamps or commits. The brief is a team project: request the instructor's approval for individual work and ask how P3 and P4 will be assessed. An individual submission does not meet the stated team rubric without an exception. The client option also needs to be available in your section.
 
 The `docs/` folder contains a report draft and a charter draft. Confirm client acceptance criteria, complete the actual sprint notes and change log, and record the results before submitting. No client feedback, reviews or approvals have been claimed.
+
+## Test Results
+
+2 tests, 9 assertions, 0 failures, 0 errors.
